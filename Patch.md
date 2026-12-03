@@ -1,9 +1,6 @@
-# Thinnakorn Jintakawes
-
----
-
-## Patch
-> การอัปเดตและแก้ไขเพื่อความมั่นคงปลอดภัยของระบบ (Security Update & Patch Management)
+# Patch
+> การอัปเดตและแก้ไขเพื่อความมั่นคงปลอดภัยของระบบ (Security Update & Patch Management)  
+> **จัดทำโดย:** Thinnakorn Jintakawes
 
 ### คำนิยามจาก CISSP
 *"Patch: An update/fix for an IT asset."*

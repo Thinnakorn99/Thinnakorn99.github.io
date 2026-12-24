@@ -2,19 +2,15 @@
 
 ## 1. ข้อมูลที่ใช้
 
-ตัวอย่างการใช้งานบนเครื่อง **Ubuntu Linux** โดยมีผู้ใช้งานและข้อมูลการเชื่อมต่อดังนี้
+ตัวอย่างการใช้งานบนเครื่อง **Ubuntu ส่วนตัว** โดยมีผู้ใช้งานและข้อมูลการเชื่อมต่อดังนี้
 
-| User | Terminal | Login time | IP Address |
-|---|---|---|---|
-| `root` | `pts/0` | 2026-12-22 23:26 | `100.110.46.118` |
-| `kunuch` | `pts/1` | 2026-12-22 23:58 | `100.110.46.118` |
-| `thinnakorn` | `pts/2` | 2026-12-22 23:59 | `100.93.202.45` |
+| User | Device / App | Terminal | Login time | IP Address |
+|---|---|---|---|---|
+| `root` | `macOS/Terminal` | `pts/0` | 2026-12-22 23:26 | `100.110.46.118` |
+| `kunuch` | `macOS/Terminal` | `pts/1` | 2026-12-22 23:58 | `100.110.46.118` |
+| `thinnakorn` | `Window/CMD` | `pts/2` | 2026-12-22 23:59 | `100.93.202.45` |
 
-ตรวจสอบผู้ใช้งานที่กำลัง Login อยู่ด้วยคำสั่ง
-
-```bash
-who
-```
+ตรวจสอบผู้ใช้งานที่กำลัง Login อยู่ด้วยคำสั่ง `who` โดย `root`
 
 ![เช็ค who](public/lets-collab-check-who.png)
 
@@ -64,10 +60,10 @@ whoami
 
 ภาพตัวอย่างผลลัพธ์จากการตรวจสอบการ Login ด้วยคำสั่ง `who`:
 
-ภาพตัวอย่างผลลัพธ์จาก kunuch:
+ภาพตัวอย่างผลลัพธ์จาก kunuch (SSH ด้วย macOS/Terminal):
 ![ผลลัพธ์คำสั่ง who ของ kunuch](public/lets-collab-kunuch-who.png)
 
-ภาพตัวอย่างผลลัพธ์จาก thinnakorn:
+ภาพตัวอย่างผลลัพธ์จาก thinnakorn (SSH ด้วย Window/CMD):
 ![ผลลัพธ์คำสั่ง who ของ thinnakorn](public/lets-collab-thinnakorn-who.png)
 
 ## 3. ผลลัพธ์
